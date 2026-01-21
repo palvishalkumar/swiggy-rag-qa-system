@@ -148,19 +148,4 @@ Created by [@palvishalkumar](https://github.com/palvishalkumar)
 **⭐ If this helped you, please star the repo!**
 ```
 
----
 
-## ⚠️ Important Notes:
-
-1. **Don't commit the PDF** - It's in `.gitignore` (too large for GitHub)
-2. **Don't commit .env** - Contains API keys (security risk)
-3. **Don't commit vectordb/** - Generated files (large)
-4. **Don't commit venv/** - Virtual environment (unnecessary)
-
----
-
-## 🎯 After Pushing:
-
-Your repo will be at:
-```
-https://github.com/palvishalkumar/swiggy-rag-qa-system
